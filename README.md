@@ -8,7 +8,7 @@ I really liked Ikea OBEGRÄNSAD and especially <a href="https://github.com/ph1p/
 <h2>What you'll need to build this project and pricing.</h2>
 You'll need a:<br>
   - PCBs - About $21 with shipping<br>
-  - Like 3kg of filament (I'm using Elegoo PETG Pro) - About $40<br>
+  - Like 3kg of filament (I'm using Elegoo PETG Pro) - About $40-50<br>
   - Super glue, T7000 or hot glue<br>
   - Lots of patience<br>
   - Screws - 25mm length, 3.5mm diameter, 8.2 mm head diameter - for me, they were free<br>
@@ -18,11 +18,11 @@ You'll need a:<br>
   - 12V to 5V converter - I'm using one from some company called TOBSUN, model EA75-5V. It worked great for the ambilight behind my monitor, so I think it's alr! - It was about $5-7<br>
 <hr>
 <h2>Assembly.</h2>
-First, get your PCBs. You'll have to solder on 512 individual LEDs, I would recommend using a hot plate for this. Next, put them into your 3D printed panels. "OUT" should be looking the same way the arrow is on the image bellow. Put some hot glue onto the PCBs so they won't come off the panels. Now, solder everything together (+ goes to +, - goes to -, and "OUT" goes to "IN"). Basically just follow what's on the image bellow (this is a view from the back).
+First, get your PCBs. You'll have to solder on 512 individual LEDs, I would recommend using a hot plate for this. Next, put them into your 3D printed panels. "OUT" should be looking the same way the arrow is on the image bellow. Put some hot glue onto the PCBs so they won't come off the panels. Connect your panels, use glue to hold them together (without the diffusers!). Now, solder everything together (+ goes to +, - goes to -, and "OUT" goes to "IN"). Basically just follow what's on the image bellow (this is a view from the back).
 <br><br>
 <img width="300" height="auto" alt="dupaaa" src="https://github.com/user-attachments/assets/15bf9591-b9e1-4e0d-9fc3-2a4cf81fa757" />
 <br><br>
-Connect it to your voltage converted in multiple places, I would recommend to solder in the power in every corner and the center. Also adding a fuse is a great idea - I'm using a 15A fuse on 5V side. Now that the panel is basically done, lets move onto flashing WLED onto your ESP!<br><br><br>
+Connect it to your voltage converted in multiple places, I would recommend to solder in the power in every corner and the center. Also adding a fuse is a great idea - I'm using a 15A fuse on 5V side. Screw in the diffusers and the panel is basically done now, lets move onto flashing WLED onto your ESP!<br><br><br>
 
 
 Go to <a href="https://install.wled.me/">this site</a>. You should see something like on the image bellow. Connect your ESP, click install and choose something like "USB JTAG/serial debug unit" (note that the name might be different!). Put in your WiFi AP info and you should now have WLED installed! Let's move on to configuring everything!<br><br>
