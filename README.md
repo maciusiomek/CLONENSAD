@@ -27,7 +27,7 @@ Connect it to your voltage converted in multiple places, I would recommend to so
 <hr><h2>Flashing the "digital clock".</h2>
 Download firmware.ino file from releases. Open it up in Arduino IDE or different program of your choice and replace "YOUR_SSID" and "YOUR_PASSWORD" with your credentials. Also adjust "NTPClient" (currently it's configured for central EU time). Just multiply your UTC number by 3600 and put it where "3600" currently is. So for UTC+1 it's 3600, UTC+2 is 7200 etc.
 <br><br>
-Now connect your ESP and flash the firmware. Now connect it to the panel (5V, Data in to pin 21, GND) and you should be done! Enjoy your LED panel clock!<br><br>
+Install Adafruit's Neopixel, NeoMatric and GFX libraries and NTPClient from Fabrice. Now connect your ESP and flash the firmware. Connect it to the panel (5V, Data in to pin 21, GND) and you should be done! Enjoy your LED panel clock!<br><br>
 [image of the panel with the current time]
 <hr><h1>Flashing and configuring WLED.</h1>
 So you choose to use WLED, follow the instructions bellow!<br><br>
