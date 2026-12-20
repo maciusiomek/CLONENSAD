@@ -25,9 +25,10 @@ First, get your PCBs. You'll have to solder on 512 individual LEDs, I would reco
 <br><br>
 Connect it to your voltage converted in multiple places, I would recommend to solder in the power in every corner and the center. Also adding a fuse is a great idea - I'm using a 15A fuse on 5V side. Screw in the diffusers and the panel is basically done now, lets flash the clock firmware! If you want to install, scroll a bit down and follow the instructions!<br><br><br>
 <hr><h2>Flashing the "digital clock".</h2>
-Download firmware.ino file from releases. Open it up in Arduino IDE or different program of your choice and replace "YOUR_SSID" and "YOUR_PASSWORD" with your credentials. Also adjust "NTPClient" (currently it's configured for central EU time). Just multiply your UTC number by 3600 and put it where "3600" currently is. So for UTC+1 it's 3600, UTC+2 is 7200 etc.<br> <br>
-
-Now connect your ESP and flash the firmware. Now connect it to the panel (5V, Data in to pin 21, GND) and you should be done! Enjoy your LED panel clock!
+Download firmware.ino file from releases. Open it up in Arduino IDE or different program of your choice and replace "YOUR_SSID" and "YOUR_PASSWORD" with your credentials. Also adjust "NTPClient" (currently it's configured for central EU time). Just multiply your UTC number by 3600 and put it where "3600" currently is. So for UTC+1 it's 3600, UTC+2 is 7200 etc.
+<br><br>
+Now connect your ESP and flash the firmware. Now connect it to the panel (5V, Data in to pin 21, GND) and you should be done! Enjoy your LED panel clock!<br><br>
+[image of the panel with the current time]
 <hr><h1>Flashing and configuring WLED.</h1>
 So you choose to use WLED, follow the instructions bellow!<br><br>
 Go to <a href="https://install.wled.me/">this site</a>. You should see something like on the image bellow. Connect your ESP, click install and choose something like "USB JTAG/serial debug unit" (note that the name might be different!). Put in your WiFi AP info and you should now have WLED installed! Let's move on to configuring everything!<br><br>
